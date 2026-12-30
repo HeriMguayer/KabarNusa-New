@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun - KabarNusa</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .auth-container {
+      max-width: 430px;
+      margin: 50px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,.08);
+    }
+
+    .auth-container h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .auth-container p {
+      text-align: center;
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .auth-container label {
+      display: block;
+      margin: 15px 0 7px;
+      font-weight: bold;
+    }
+
+    .auth-container input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ddd;
+      border-radius: 7px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    .auth-container button {
+      width: 100%;
+      margin-top: 22px;
+      padding: 13px;
+      background: #e63946;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .auth-container .auth-link {
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-main">
+      <a href="index.html" class="logo">KabarNusa</a>
+      <a href="index.html">Beranda</a>
+    </div>
+  </header>
+
+  <main class="auth-container">
+    <h1>Buat Akun</h1>
+    <p>Daftar untuk bergabung dengan KabarNusa.</p>
+
+    <form id="registerForm">
+      <label for="nama">Nama</label>
+      <input
+        type="text"
+        id="nama"
+        placeholder="Masukkan nama"
+        required
+      >
+
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="Masukkan email"
+        required
+      >
+
+      <label for="password">Kata sandi</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Minimal 8 karakter"
+        minlength="8"
+        required
+      >
+
+      <button type="submit">Daftar Sekarang</button>
+    </form>
+
+    <div class="auth-link">
+      Sudah punya akun?
+      <a href="login.html">Masuk</a>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("registerForm")
+      .addEventListener("submit", function(event) {
+        event.preventDefault();
+        alert("Form pendaftaran masih dalam tahap pengembangan. Sistem akun belum aktif.");
+      });
+  </script>
+
+</body>
+</html>

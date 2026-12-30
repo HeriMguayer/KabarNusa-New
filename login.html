@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - KabarNusa</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .login-container {
+      max-width: 430px;
+      margin: 50px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,.08);
+    }
+
+    .login-container h1,
+    .login-container p {
+      text-align: center;
+    }
+
+    .login-container p {
+      color: #666;
+    }
+
+    .login-container label {
+      display: block;
+      margin: 17px 0 7px;
+      font-weight: bold;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ddd;
+      border-radius: 7px;
+      box-sizing: border-box;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 13px;
+      margin-top: 22px;
+      background: #e63946;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    .login-container .register-link {
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-main">
+      <a href="index.html" class="logo">KabarNusa</a>
+      <a href="index.html">Beranda</a>
+    </div>
+  </header>
+
+  <main class="login-container">
+    <h1>Selamat Datang</h1>
+    <p>Masuk ke akun KabarNusa.</p>
+
+    <form id="loginForm">
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="Masukkan email"
+        required
+      >
+
+      <label for="password">Kata sandi</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Masukkan kata sandi"
+        required
+      >
+
+      <button type="submit">Masuk</button>
+    </form>
+
+    <div class="register-link">
+      Belum punya akun?
+      <a href="daftar.html">Daftar sekarang</a>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("loginForm")
+      .addEventListener("submit", function(event) {
+        event.preventDefault();
+        alert("Sistem login belum aktif. Database akun belum terhubung.");
+      });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KabarNusa - Portal berita dan informasi Indonesia terkini.">
+  <meta name="theme-color" content="#101c35">
+  <title>KabarNusa - Berita Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="topbar">
+    <span>PORTAL INFORMASI INDONESIA</span>
+    <span id="tanggal"></span>
+  </div>
+
+  <div class="header-main">
+    <a href="index.html" class="logo">Kabar<span>Nusa</span></a>
+    <button id="menuBtn" aria-label="Buka menu">☰</button>
+    <div class="header-actions">
+      <a href="login.html">Masuk</a>
+      <a href="daftar.html" class="register">Daftar</a>
+    </div>
+  </div>
+
+  <nav id="nav">
+    <a href="index.html">Beranda</a>
+    <a href="#nasional">Nasional</a>
+    <a href="#teknologi">Teknologi</a>
+    <a href="#ekonomi">Ekonomi</a>
+    <a href="#hiburan">Hiburan</a>
+    <a href="#olahraga">Olahraga</a>
+    <a href="#game">Game</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="breaking">
+    <strong>INFO</strong>
+    <span>Selamat datang di KabarNusa — sumber informasi dan berita Indonesia.</span>
+  </section>
+
+  <section class="hero">
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200"
+           alt="Ilustrasi berita dan media">
+      <div class="hero-overlay">
+        <span class="tag">BERITA UTAMA</span>
+        <h1>Informasi Indonesia dalam Satu Portal</h1>
+        <p>Ikuti perkembangan berita, teknologi, ekonomi, hiburan, dan berbagai topik menarik.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad-box">
+    <small>RUANG IKLAN</small>
+    <p>Tempat pemasangan iklan KabarNusa</p>
+  </div>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Jelajahi Kategori</h2>
+    </div>
+    <div class="categories">
+      <a href="#nasional">🇮🇩 Nasional</a>
+      <a href="#teknologi">💻 Teknologi</a>
+      <a href="#ekonomi">📈 Ekonomi</a>
+      <a href="#hiburan">🎬 Hiburan</a>
+      <a href="#olahraga">⚽ Olahraga</a>
+      <a href="#kuliner">🍜 Kuliner</a>
+      <a href="#game">🎮 Game</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Berita Terbaru</h2>
+      <a href="artikel.html">Lihat semua →</a>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="searchInput"
+        placeholder="Cari berita atau topik...">
+      <button id="searchBtn">Cari</button>
+    </div>
+
+    <div id="newsContainer" class="news-grid">
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=700"
+             alt="Media dan berita">
+        <div class="news-content">
+          <span class="tag">Nasional</span>
+          <h3>Perkembangan informasi dan kebijakan di Indonesia</h3>
+          <p>Ikuti informasi nasional melalui berita dan sumber terpercaya.</p>
+          <a href="artikel.html">Baca selengkapnya →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700"
+             alt="Teknologi komputer">
+        <div class="news-content">
+          <span class="tag">Teknologi</span>
+          <h3>Perkembangan teknologi digital masa kini</h3>
+          <p>Mengenal perkembangan teknologi dan inovasi digital.</p>
+          <a href="artikel.html">Baca selengkapnya →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700"
+             alt="Analisis ekonomi">
+        <div class="news-content">
+          <span class="tag">Ekonomi</span>
+          <h3>Mengenal perkembangan ekonomi digital</h3>
+          <p>Informasi seputar bisnis, keuangan, dan ekonomi.</p>
+          <a href="artikel.html">Baca selengkapnya →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700"
+             alt="Hiburan dan film">
+        <div class="news-content">
+          <span class="tag">Hiburan</span>
+          <h3>Informasi dunia hiburan dan film</h3>
+          <p>Ikuti kabar film, musik, dan industri hiburan.</p>
+          <a href="artikel.html">Baca selengkapnya →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700"
+             alt="Olahraga">
+        <div class="news-content">
+          <span class="tag">Olahraga</span>
+          <h3>Berita dan perkembangan dunia olahraga</h3>
+          <p>Informasi pertandingan, atlet, dan kompetisi.</p>
+          <a href="artikel.html">Baca selengkapnya →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700"
+             alt="Gaming">
+        <div class="news-content">
+          <span class="tag">Game</span>
+          <h3>Informasi dunia game dan esports</h3>
+          <p>Update game, teknologi gaming, dan esports.</p>
+          <a href="artikel.html">Baca selengkapnya →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="ad-box">
+    <small>RUANG IKLAN</small>
+    <p>Area iklan tambahan</p>
+  </div>
+
+  <section class="newsletter">
+    <h2>Selalu Ikuti KabarNusa</h2>
+    <p>Temukan informasi dan berita dari berbagai kategori.</p>
+    <a href="daftar.html">Buat akun sekarang</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-logo">Kabar<span>Nusa</span></div>
+  <p>Portal berita dan informasi Indonesia.</p>
+  <div class="footer-links">
+    <a href="tentang.html">Tentang Kami</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="privasi.html">Kebijakan Privasi</a>
+  </div>
+  <p class="copyright">© 2026 KabarNusa. Hak cipta dilindungi.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

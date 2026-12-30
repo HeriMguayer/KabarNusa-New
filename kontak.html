@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - KabarNusa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>KabarNusa</h1>
+  <p>Portal informasi dan berita Indonesia</p>
+  <a href="index.html">← Kembali ke Beranda</a>
+</header>
+
+<main class="container">
+  <h2>Hubungi Kami</h2>
+  <p>Punya pertanyaan, saran, atau ingin menyampaikan koreksi berita? Kirim pesan melalui formulir berikut.</p>
+
+  <form id="contactForm">
+    <label for="nama">Nama</label>
+    <input id="nama" type="text" required>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" required>
+
+    <label for="pesan">Pesan</label>
+    <textarea id="pesan" rows="6" required></textarea>
+
+    <button type="submit">Kirim Pesan</button>
+  </form>
+
+  <p id="status"></p>
+  <p><strong>Catatan:</strong> Formulir ini belum mengirim pesan ke server. Sistem pengiriman akan dibuat setelah layanan backend disiapkan.</p>
+</main>
+
+<footer class="footer">
+  <p>© 2026 KabarNusa</p>
+  <a href="privasi.html">Kebijakan Privasi</a>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  document.getElementById("status").textContent =
+    "Formulir masih dalam tahap pengembangan. Pesan belum terkirim.";
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - KabarNusa</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .admin-container {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .admin-panel {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 15px rgba(0,0,0,.08);
+    }
+
+    .admin-panel label {
+      display: block;
+      margin: 15px 0 7px;
+      font-weight: bold;
+    }
+
+    .admin-panel input,
+    .admin-panel textarea,
+    .admin-panel select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 7px;
+      box-sizing: border-box;
+    }
+
+    .admin-panel textarea {
+      min-height: 130px;
+    }
+
+    .admin-panel button {
+      margin-top: 18px;
+      padding: 12px 20px;
+      background: #e63946;
+      color: white;
+      border: 0;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    .admin-warning {
+      background: #fff3cd;
+      padding: 14px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-main">
+      <a href="index.html" class="logo">KabarNusa Admin</a>
+      <a href="index.html">Lihat Website</a>
+    </div>
+  </header>
+
+  <main class="admin-container">
+    <h1>Dashboard Admin</h1>
+
+    <div class="admin-warning">
+      Ini masih tampilan demonstrasi. Belum ada autentikasi admin
+      atau penyimpanan artikel ke server.
+    </div>
+
+    <section class="admin-panel">
+      <h2>Buat Artikel</h2>
+
+      <form id="articleForm">
+        <label for="judul">Judul artikel</label>
+        <input id="judul" type="text" required>
+
+        <label for="kategori">Kategori</label>
+        <select id="kategori" required>
+          <option value="">Pilih kategori</option>
+          <option>Nasional</option>
+          <option>Teknologi</option>
+          <option>Ekonomi</option>
+          <option>Hiburan</option>
+          <option>Olahraga</option>
+          <option>Game</option>
+          <option>Kuliner</option>
+        </select>
+
+        <label for="gambar">URL gambar</label>
+        <input id="gambar" type="url" placeholder="https://...">
+
+        <label for="isi">Isi artikel</label>
+        <textarea id="isi" required></textarea>
+
+        <button type="submit">Simpan Artikel</button>
+      </form>
+
+      <p id="status"></p>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("articleForm")
+      .addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("status").textContent =
+          "Form berhasil diisi, tetapi artikel belum tersimpan karena database belum terhubung.";
+      });
+  </script>
+
+</body>
+</html>
